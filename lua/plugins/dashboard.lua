@@ -5,7 +5,7 @@ return {
     lazy = false,
     dependencies = { { "nvim-tree/nvim-web-devicons" } },
     config = function()
-      local theme = "hyper"
+      local theme = "doom" -- doom | hyper
       local logo = {
         [[                 (             )                                  ]],
         [[                 `--(_   _)--'                                    ]],
@@ -24,7 +24,7 @@ return {
       }
 
       if theme == "doom" then
-        for _ = 1, 3 do
+        for _ = 1, 2 do
           table.insert(logo, 1, "")
         end
         table.insert(logo, "")
@@ -37,15 +37,15 @@ return {
       }
 
       local center = {
-        {
-          action = "lua LazyVim.pick()()",
-          desc = " Find File                                    ",
-          icon = " ",
-          key = "f",
-        },
+        -- {
+        --   action = "lua LazyVim.pick()()",
+        --   desc = " Find File                                    ",
+        --   icon = " ",
+        --   key = "f",
+        -- },
         {
           action = "ene | startinsert",
-          desc = " New File",
+          desc = " New File                                        ",
           icon = " ",
           key = "n",
         },
