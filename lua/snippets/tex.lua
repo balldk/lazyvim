@@ -190,6 +190,10 @@ local inline_snippets = {
   s("tx", fmt("\\text{{{}}}", { i(1) })),
   s("op", fmt("\\operatorname{{{}}}", { i(1) })),
   s("->^", fmt("\\xrightarrow{{{}}}", { i(1) })),
+  s("msep", t("\\quad \\text{{{}}}\\quad "), { i(1) }),
+  s("idef", fmt("\\textdef{{{}}}", { i(1) })),
+  s("cal", fmt("\\mathcal{{{}}}", { i(1) })),
+  s("frak", fmt("\\mathfrak{{{}}}", { i(1) })),
 }
 
 local constant_snippets = {
@@ -205,6 +209,7 @@ local constant_snippets = {
   s({ trig = "\\=>", wordTrig = false }, t({ "\\\\", "\\Rightarrow\\quad & " })),
   s("=>&", t("\\Rightarrow\\quad & ")),
   s("=>", t("\\Rightarrow ")),
+  s("mand", t("\\quad \\text{and}\\quad ")),
 }
 
 local symbol_snippets = {
